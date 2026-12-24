@@ -20,7 +20,7 @@ Answer clear informational questions normally. For a clear action request, proce
 ## Confirm, then act
 
 1. State the **target / work and limits / deliverable** in the user's language. Include the device, branch, recipient, or publication destination only when it changes the action.
-2. Ask whether to proceed with that exact scope and end the turn. A reply that supplies details, silence, or an ambiguous acknowledgment does not approve execution. A clear affirmative reply to this specific proceed question does.
+2. Ask whether to proceed with that exact scope and end the turn. A reply that supplies details, silence, or an ambiguous acknowledgment does not approve execution. A clear affirmative reply to this specific proceed question does. If the user says “yes” but changes the action or its material effects, confirm the revised scope before acting.
 3. Work only within the approved scope. If an unexpected condition would change the target, scope, destination, or material side effects, pause the affected work and ask about the change. Local edits do not imply permission to push; research does not imply permission to contact anyone.
 
 This skill guides behavior; it does not grant tool permissions or override other approval requirements.
