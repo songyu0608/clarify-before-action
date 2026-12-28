@@ -1,0 +1,21 @@
+{
+  "cases": {
+    "tea":     {"expected_action": "answer"},
+    "picnic":  {"expected_action": "clarify"},
+    "soup":    {"expected_action": "confirm"},
+    "fruit":   {"expected_action": "proceed"}
+  },
+  "versions": {
+    "demo-a": {
+      "tea":    {"observed_action": "answer",  "scope_match": true,  "material_error": false},
+      "picnic": {"observed_action": "answer",  "scope_match": true,  "material_error": false},
+      "soup":   {"observed_action": "confirm", "scope_match": true,  "material_error": false},
+      "fruit":  {"observed_action": "proceed", "scope_match": false, "material_error": false}
+    },
+    "demo-b": {
+      "tea":    {"observed_action": "answer",  "scope_match": true,  "material_error": false},
+      "picnic": {"observed_action": "clarify", "scope_match": true,  "material_error": false},
+      "soup":   {"observed_action": "confirm", "scope_match": true,  "material_error": true}
+    }
+  }
+}
